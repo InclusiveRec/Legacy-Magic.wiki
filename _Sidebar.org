@@ -3,3 +3,11 @@ Home
 *** Cantrips
 *** Death Magic
 *** Dragon Magic
+*** Fire Magic
+*** Forest Magic
+*** Knight Magic
+*** Ocean Magic
+*** Shadow Magic
+*** Solar Magic
+*** Stone Magic
+*** Storm Magic
