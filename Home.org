@@ -1,0 +1,14 @@
+* Galdur MagicSpells Wiki
+This Wiki contains documentation of various spells that are implemented on the server. Use the sidebar to navigate the various schools.
+
+** Schools of Magic
+- Death Magic
+- Dragon Magic
+- Fire Magic
+- Forest Magic
+- Knight Magic
+- Ocean Magic
+- Shadow Magic
+- Solar Magic
+- Stone Magic
+- Storm Magic
