@@ -6,8 +6,14 @@ Fire Magic is centered around flames.
 
 ** Conjuration Spells
 *** Lore of Flames
+*** Fiery Staff
 
 ** 1-5 Memory Spells
+*** Firebreathing
+*** Fireproof
+*** Smoke
+*** Spark
+*** Fireball
 
 ** 6-10 Memory Spells
 
