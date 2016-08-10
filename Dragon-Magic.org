@@ -1,13 +1,21 @@
 Dragon Magic is centered around teleportation and dragon abilities
 
 ** Mystical Items and Relics
+*** Dragon Grimoire
 
 ** Conjuration Spells
+*** Lore of Dragons
 
 ** 1-5 Memory Spells
 
 ** 6-10 Memory Spells
+*** Gate
+*** Recall
+*** Summon Helper
 
 ** 10+ Memory Spells
+
+** Bonus Spells
+*** Enderchest
 
 ** Cross School Spells
