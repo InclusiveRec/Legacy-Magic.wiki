@@ -1,12 +1,21 @@
 Shadow Magic is centered around shadows.
 
 ** Mystical Items and Relics
+*** Book of Shadows
 
 ** Conjuration Spells
+*** Lore of Shadows
 
 ** 1-5 Memory Spells
+*** Blind
+*** Blink
+*** Invisibility
+*** Nightvision
+*** Dim
+*** Lightsout
 
 ** 6-10 Memory Spells
+*** Duskrite
 
 ** 10+ Memory Spells
 
