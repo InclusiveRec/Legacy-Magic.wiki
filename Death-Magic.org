@@ -1,0 +1,29 @@
+Death Magic is centered around trade-offs; giving health for mana, etc.
+
+** Mystical Items and Relics
+*** Necronomicon
+*** Carved Bone
+*** Sacrificial Knife
+
+** Conjuration Spells
+*** Lore of Death
+*** Bone Carving
+*** Stain Steel
+*** Bottle Soul
+
+** 1-5 Memory Spells
+*** Sacrifice
+*** Blood for Blood
+*** Drain
+*** Rupture
+
+** 6-10 Memory Spells
+*** Necrotic Claw
+*** Death Ray
+
+** 10+ Memory Spells
+*** Awakening
+*** Revenant
+
+** Cross School Spells
+*** Spite
