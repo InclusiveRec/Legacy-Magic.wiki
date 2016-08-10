@@ -1,5 +1,5 @@
 Home
 
-**** Cantrips
+*** Cantrips
 Death Magic
 Dragon Magic
