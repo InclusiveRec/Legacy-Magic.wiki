@@ -1,6 +1,6 @@
 [[https://github.com/InclusiveRec/Magic/wiki][Home]]
 
-*** Cantrips
+*** [[https://github.com/InclusiveRec/Magic/wiki/Cantrips][Cantrips]]
 *** Death Magic
 *** Dragon Magic
 *** Fire Magic
