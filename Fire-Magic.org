@@ -1,8 +1,11 @@
 Fire Magic is centered around flames.
 
 ** Mystical Items and Relics
+*** Fiery Grimoire
+*** Rod of Pyromancy
 
 ** Conjuration Spells
+*** Lore of Flames
 
 ** 1-5 Memory Spells
 
