@@ -1,13 +1,13 @@
 [[https://github.com/InclusiveRec/Magic/wiki][Home]]
 
 *** [[https://github.com/InclusiveRec/Magic/wiki/Cantrips][Cantrips]]
-*** Death Magic
-*** Dragon Magic
-*** Fire Magic
-*** Forest Magic
-*** Knight Magic
-*** Ocean Magic
-*** Shadow Magic
-*** Solar Magic
-*** Stone Magic
-*** Storm Magic
+*** [[https://github.com/InclusiveRec/Magic/wiki/Death-Magic][Death Magic]]
+*** [[https://github.com/InclusiveRec/Magic/wiki/Dragon-Magic][Dragon Magic]]
+*** [[https://github.com/InclusiveRec/Magic/wiki/Fire-Magic][Fire Magic]]
+*** [[https://github.com/InclusiveRec/Magic/wiki/Forest-Magic][Forest Magic]]
+*** [[https://github.com/InclusiveRec/Magic/wiki/Knight-Magic][Knight Magic]]
+*** [[https://github.com/InclusiveRec/Magic/wiki/Ocean-Magic][Ocean Magic]]
+*** [[https://github.com/InclusiveRec/Magic/wiki/Shadow-Magic][Shadow Magic]]
+*** [[https://github.com/InclusiveRec/Magic/wiki/Solar-Magic][Solar Magic]]
+*** [[https://github.com/InclusiveRec/Magic/wiki/Stone-Magic][Stone Magic]]
+*** [[https://github.com/InclusiveRec/Magic/wiki/Storm-Magic][Storm Magic]]
