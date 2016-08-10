@@ -1,7 +1,21 @@
 Cantrip Spells are the basic spells that all players have access to from the start.
 
+** Function Spells
 *** List
 *** Help
 *** Forget
+
+** Bonus Spells
 *** Firework
+
+** Apprentice Spells
 *** Bind
+*** Unbind
+
+** Journeyman Spells
+*** Scroll
+
+** Master Spells
+*** Tome
+*** Spellbook
+*** Teach
