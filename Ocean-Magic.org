@@ -1,10 +1,20 @@
 Ocean Magic is centered around water.
 
 ** Mystical Items and Relics
+*** Hydromancy
+*** Hydromantic Focus
+*** Dowsing Rod
 
 ** Conjuration Spells
+*** Lore of Oceans
+*** Hydro Focus
+*** Dowsing Rod
 
 ** 1-5 Memory Spells
+*** Gills
+*** Water
+*** Waterwalk
+*** Geyser
 
 ** 6-10 Memory Spells
 
