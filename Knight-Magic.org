@@ -1,10 +1,25 @@
 Knight Magic is centered around swordplay, archery, and mounted combat.
 
 ** Mystical Items and Relics
+*** Heraldric Manual
+*** War Saddle
+*** Broadsword
+*** Elvensteel Blade
+*** Great Helm
+*** Hauberk
+*** Banded Greaves
+*** Spurs
 
 ** Conjuration Spells
+*** Lore of Nighthood
+*** Knightly Saddle
+*** Knightly Sword
 
 ** 1-5 Memory Spells
+*** Warhorse
+*** Stunning Blow
+*** Knight Harness
+*** Determination
 
 ** 6-10 Memory Spells
 
