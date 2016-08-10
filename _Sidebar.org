@@ -1,4 +1,4 @@
-Home
+[[https://github.com/InclusiveRec/Magic/wiki][Home]]
 
 *** Cantrips
 *** Death Magic
