@@ -1,12 +1,38 @@
 Forest Magic is centered around nature.
 
 ** Mystical Items and Relics
+*** Herbology
+*** Magic Sickle
+*** Oak Wand
+*** Wolf's Fang
+*** Hunting Knife
+
+** Reagents
+*** Woodland Amalgam
 
 ** Conjuration Spells
+*** Lore of the Woods
+*** Gardener
+*** Woodland Wand
+*** Hunting Knife
+*** Woodland Amalgam
 
 ** 1-5 Memory Spells
+*** Forage
+*** Lifewalk
+*** Mulch
+*** Trapper
+*** Haste
+*** Leap
+*** Safefall
+*** Entangle
+*** Hedge
+*** Fang
+*** Rend
+*** Wolf
 
 ** 6-10 Memory Spells
+*** Call of the Wild
 
 ** 10+ Memory Spells
 
