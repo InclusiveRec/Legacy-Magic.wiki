@@ -1,13 +1,24 @@
 Storm Magic is centered around the power of weather.
 
 ** Mystical Items and Relics
+*** Book of Storms
+*** Stormhammer
+*** Storm Amalgam
 
 ** Conjuration Spells
+*** Lore of Storms
+*** Stormhammer
+*** Storm Amalgam
 
 ** 1-5 Memory Spells
+*** Gust
+*** Lightning
 
 ** 6-10 Memory Spells
+*** Stormy
+*** Windwalk
 
 ** 10+ Memory Spells
 
 ** Cross School Spells
+*** Freeze
