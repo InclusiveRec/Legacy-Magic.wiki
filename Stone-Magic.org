@@ -1,12 +1,29 @@
 Stone Magic is centered around the earth.
 
 ** Mystical Items and Relics
+*** Stone Tablet
+*** Miner's Pick
+*** Stonecutter's Pick
+*** Mason's Trowel
+
+** Reagents
+*** Mortar
 
 ** Conjuration Spells
+*** Lore of the Rock
+*** Magic Pickaxe
+*** Cutter Pickaxe
+*** Mason's Trowel
 
 ** 1-5 Memory Spells
+*** Mix Mortar
+*** Patchwork
+*** Repair
+*** Dowse
+*** Mighty Swing
 
 ** 6-10 Memory Spells
+*** Stonevision
 
 ** 10+ Memory Spells
 
